@@ -8,7 +8,7 @@
 <img src="assets/identity-badge.svg" width="90%" alt="Sagarika D S identity badge" />
 </div>
 
-Focus areas: 
+Focus Areas: 
 Artificial Intelligence & Data Science Engineer • Full Stack & Software Development • Networks GenAI/RAG • Problem Solver • ML,DL&AI • Backend Engineer • Data Engineer • Developer • Cloud
 
 <div align="center">

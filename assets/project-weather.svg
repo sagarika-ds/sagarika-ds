@@ -12,13 +12,14 @@
   <line x1="24" y1="116" x2="416" y2="116" stroke="#1E1E2A" stroke-width="1"/>
 
   <text x="24" y="138" font-family="Arial, sans-serif" font-size="12" fill="#8B8B96">
-    <tspan x="24" dy="0">Multivariate forecasting system using</tspan>
-    <tspan x="24" dy="16">LSTM and Transformer architectures.</tspan>
+    <tspan x="24" dy="0">Streamlit-based weather forecasting tool</tspan>
+    <tspan x="24" dy="16">using LSTM and CPU-optimized Transformer</tspan>
+    <tspan x="24" dy="16">models for temperature prediction.</tspan>
   </text>
 
-  <text x="24" y="188" font-family="Arial, sans-serif" font-size="12" fill="#8B8B96">
-    <tspan x="24" dy="0">Projects weather across 7, 14, and</tspan>
-    <tspan x="24" dy="16">30-day horizons.</tspan>
+  <text x="24" y="204" font-family="Arial, sans-serif" font-size="12" fill="#8B8B96">
+    <tspan x="24" dy="0">Forecasts 7, 14, or 30-day horizons</tspan>
+    <tspan x="24" dy="16">and assesses future heat risk levels.</tspan>
   </text>
 
   <rect x="24" y="240" width="66" height="20" rx="3" fill="none" stroke="#7B5FFF"/>

@@ -8,8 +8,8 @@
 <img src="assets/identity-badge.svg" width="90%" alt="Sagarika D S identity badge" />
 </div>
 
-Focus Areas: 
-Artificial Intelligence & Data Science Engineer • Full Stack & Software Development • Networks GenAI/RAG • Problem Solver • ML,DL&AI • Backend Engineer • Data Engineer • Developer • Cloud
+Focus Areas:
+Artificial Intelligence & Data Science Engineer • Full Stack & Software Development • Networks GenAI/RAG • Problem Solver • ML/DL&AI • Backend Engineer • Data Engineer • Developer • Cloud
 
 <div align="center">
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -40,6 +40,11 @@ PROJECT UNIVERSE
 
 <div align="center">
 
+<a href="https://github.com/sagarika-ds/campus-nms"><img src="assets/project-campus-nms.svg" width="48%" alt="Project Campus NMS" /></a>
+<a href="https://github.com/sagarika-ds/netconf-restconf-demo"><img src="assets/project-netconf-restconf-demo.svg" width="48%" alt="Project NETCONF + RESTCONF Demo" /></a>
+
+<br/><br/>
+
 <img src="assets/project-ekidp.svg" width="48%" alt="Project EKIDP" />
 <img src="assets/project-newsai.svg" width="48%" alt="Project AI News Intelligence" />
 
@@ -58,13 +63,13 @@ EXPERIMENT LAB
 
 <details>
 <summary><b>Click to view active experiments</b></summary>
-<br/>
-01 → AI Agents
-02 → Advanced Spring Boot
-03 → Cloud Architecture
-04 → System Design
-05 → Generative AI
-06 → Developer Tools
+<br>
+01 ↳ AI Agents
+02 ↳ Advanced Spring Boot
+03 ↳ Cloud Architecture
+04 ↳ System Design
+05 ↳ Generative AI
+06 ↳ Developer Tools
 
 </details>
 
@@ -76,7 +81,7 @@ EXPERIMENT LAB
 
 <div align="center">
 
-**View live activity →** [github.com/sagarika-ds](https://github.com/sagarika-ds)
+**View live activity ↳** [github.com/sagarika-ds](https://github.com/sagarika-ds)
 
 </div>
 

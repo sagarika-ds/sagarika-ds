@@ -1,0 +1,39 @@
+<svg width="440" height="280" viewBox="0 0 440 280" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="438" height="278" rx="8" fill="#0A0A0F" stroke="#1E1E2A" stroke-width="1"/>
+
+  <text x="24" y="34" font-family="Consolas, monospace" font-size="11" letter-spacing="1" fill="#8B8B96">PROJECT_002</text>
+  <circle cx="410" cy="30" r="4" fill="#4ADE80"/>
+
+  <text x="24" y="62" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#F5F5F7">NETCONF + RESTCONF</text>
+
+  <text x="24" y="86" font-family="Consolas, monospace" font-size="10" fill="#4ADE80">STATUS: OPERATIONAL</text>
+  <text x="24" y="102" font-family="Consolas, monospace" font-size="10" fill="#8B8B96">CLASS: Network Automation</text>
+
+  <line x1="24" y1="116" x2="416" y2="116" stroke="#1E1E2A" stroke-width="1"/>
+
+  <text x="24" y="138" font-family="Arial, sans-serif" font-size="12" fill="#8B8B96">
+    <tspan x="24" dy="0">Java Spring Boot demo for managing</tspan>
+    <tspan x="24" dy="16">Cisco devices with NETCONF over SSH</tspan>
+    <tspan x="24" dy="16">and RESTCONF APIs.</tspan>
+  </text>
+
+  <text x="24" y="204" font-family="Arial, sans-serif" font-size="12" fill="#8B8B96">
+    <tspan x="24" dy="0">Reads device configuration and interface</tspan>
+    <tspan x="24" dy="16">data using YANG-based management.</tspan>
+  </text>
+
+  <rect x="24" y="240" width="58" height="20" rx="3" fill="none" stroke="#7B5FFF"/>
+  <text x="53" y="254" font-family="Consolas, monospace" font-size="9" fill="#7B5FFF" text-anchor="middle">Java 17</text>
+
+  <rect x="90" y="240" width="82" height="20" rx="3" fill="none" stroke="#00D9FF"/>
+  <text x="131" y="254" font-family="Consolas, monospace" font-size="9" fill="#00D9FF" text-anchor="middle">Spring Boot</text>
+
+  <rect x="180" y="240" width="72" height="20" rx="3" fill="none" stroke="#7B5FFF"/>
+  <text x="216" y="254" font-family="Consolas, monospace" font-size="9" fill="#7B5FFF" text-anchor="middle">NETCONF</text>
+
+  <rect x="260" y="240" width="78" height="20" rx="3" fill="none" stroke="#00D9FF"/>
+  <text x="299" y="254" font-family="Consolas, monospace" font-size="9" fill="#00D9FF" text-anchor="middle">RESTCONF</text>
+
+  <rect x="346" y="240" width="70" height="20" rx="3" fill="none" stroke="#7B5FFF"/>
+  <text x="381" y="254" font-family="Consolas, monospace" font-size="9" fill="#7B5FFF" text-anchor="middle">YANG</text>
+</svg>
